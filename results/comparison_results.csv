@@ -1,0 +1,7 @@
+Algorithm,Path Found,Explored Nodes,Path Length (Cells),Path Cost,Execution Time (ms)
+Breadth-First Search (BFS),Yes,332,28,27,0.6559
+Depth-First Search (DFS),Yes,194,46,45,0.3447
+Uniform Cost Search (UCS),Yes,332,28,27,0.7489
+Greedy Best-First Search,Yes,28,28,27,0.0813
+A* Search (A-Star),Yes,28,28,27,0.0951
+Iterative Deepening A* (IDA*),Yes,28,28,27,0.1761
